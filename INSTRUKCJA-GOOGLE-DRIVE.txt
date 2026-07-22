@@ -1,0 +1,19 @@
+SYNCHRONIZACJA GOOGLE DRIVE — MAZDA 2 KOSZTY
+
+1. Umieść cały folder car-app pod adresem HTTPS albo uruchom go przez localhost.
+2. W Google Cloud włącz Google Drive API.
+3. Utwórz OAuth Client ID typu „Web application”.
+4. W Authorized JavaScript origins wpisz origin pokazany w aplikacji:
+   Ustawienia → Google Drive — baza danych → Authorized JavaScript origin.
+5. W ekranie zgody OAuth dodaj zakres:
+   https://www.googleapis.com/auth/drive.appdata
+6. W aplikacji wklej Client ID kończący się na:
+   .apps.googleusercontent.com
+7. Kliknij „Zapisz konfigurację”, następnie „Połącz konto Google”.
+
+Nie wpisuj Client Secret, hasła, tokenu ani kodów 2FA.
+
+Dane aplikacji i załączniki są zapisywane w ukrytym folderze appDataFolder.
+Po ponownym uruchomieniu aplikacji może być konieczne ponowne kliknięcie
+„Połącz konto Google”, ponieważ przeglądarkowa aplikacja nie przechowuje
+refresh tokenu ani hasła użytkownika.
